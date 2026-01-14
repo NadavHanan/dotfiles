@@ -1,0 +1,1399 @@
+nmcli c u eduroam --ask
+systemctl stop NetworkManager
+systemctl status NetworkManager iwd
+iwctl
+ls
+ls -la
+ls -la
+ll
+ll -a 
+cd fonts-main
+ls
+bat README.md
+ll -a
+cd
+rm -rf fonts-main
+ll
+ll -a
+chrome
+iwctl 
+iwctl 
+systemctl status NetworkManager
+fastfetch
+nvim .local/share/omarchy/default/hypr/windows.conf 
+git config --list
+git config --list|grep name
+fzf
+bat .config/git/config
+ls /usr/bin/gh
+bat /usr/bin/gh
+/usr/bin/gh auth git-credential
+/usr/bin/gh auth git-credential | bat
+cat $(/usr/bin/gh auth git-credential)
+lsjfd
+lsfd -h
+man lsfd
+man lsfd
+lsfd 
+lsfd  |grep  1 
+lsfd | head
+ls
+ls blk
+lsblk
+cd music
+cd Music
+ls
+ll
+ll -a 
+sudo mount /dev/sda1 .
+sudo mount /dev/sda1 .
+ls
+ls
+sudo mount /dev/sda1 /usb
+tldr mount
+mount
+tldr mount
+sudo -m mount /dev/sda1 /usb
+sudo mount -m /dev/sda1 /usb
+ls
+cd
+ls
+cd Music
+ls
+tldr unmount
+tldr umount
+umount /dev/sda1
+sudo umount /dev/sda1
+ls
+cd
+ls
+cd Music
+ls
+ls
+ls
+ls
+cd
+ls
+ll music
+ll Music
+ll 
+rm -rf Music
+sudo rm -rf Music
+sudo rm -rf Music
+systemctl status NetworkManager iwd
+man lsfd
+tldr hyprctl 
+hyprctl workspaces
+man hyprctl 
+hyprctl clients
+hyprctl splash
+hyprctl splash
+hyprctl 
+hyprctl -h
+hyprctl -h | grep flo
+hyprctl -h | grep fl
+hyprctl version
+hyprctl reload
+hyprctl reload
+hyprctl notify ljfdslk
+hyprctl notify INFO "jfskj"
+hyprctl notify 1 "lkfjs"
+hyprctl notify 5
+hyprctl notify 5 fjak
+hyprctl notify 5 -help
+hyprctl notify -h
+hyprctl devices
+hyprctl layers
+hyprctl layouts
+man git
+ls
+cat Downloads
+sudo cat Downloads
+sudo umount Music
+ls
+cd Music
+ls
+cd
+ls
+ls Music
+ls /mnt
+ls /
+ls -L3 / 
+ls -L=3 / 
+ls -TL=3 / 
+ls -TL=3 / | grep media
+cd / 
+ls
+lsblk
+ls
+fzf
+nvim $(fzf)
+nvim $(fzf)
+groups
+ls /
+ls -TL2
+ls -TL2 | grep med
+ls -laih
+ls -laih /
+ls -alih /
+ll -ia
+ll -ia /
+ls /tmp
+cat /tmp/tmp.NdTTdPGa2c.txt
+df -ih
+pacman 
+pacman -Qi grub
+pacman -Qi zen
+pacman -Qi pacman
+pacman -Qi less
+sudo -s
+sudo bash
+sudo zsh
+ls -a | grep pro
+ls -ra | grep pro
+ls -al  | grep pro
+ls -a  | grep pro
+ls -a .z | grep pro
+ls -a .zsh | grep pro
+ls -a .zsh
+less
+less .bash_p
+less .bash_profile
+bash
+reset
+lskjdf || echo failed
+lskjdf -q || echo failed
+ls  || echo failed
+ls
+ls Work 
+ls Work/tries
+ls Work/tries || echo 0
+ls Work/tries || echo 0
+ls Work/tries || echo error
+ls Work/trie || echo error
+ls Work/trie -q || echo error
+ls -q Work/trie || echo error
+systemctl status NetworkManager iwd
+nmcli
+nmcli c w d
+nmcli c d
+nmcli c d HUJI-guest
+nmcli c u HUJI-guest
+ls
+cat > file.txt
+ls
+cat file.txt
+rm file.txt
+cat > file.txt
+cat file.txt
+cat >> file.txt
+cat file.txt
+cat > file.txt
+cat file.txt
+rm file.txt
+ls
+builtin cd -- /home/nadav/python_files/cognition/y2
+ls
+v ex3.py
+tldr sed
+cd 
+ls
+ls -l > ls.txt
+ls
+cat ls.txt
+time
+tldr time
+tldr date
+date
+date -d "2000-01-01"
+date +%s
+date -u 
+date -u +%Y
+date -u +%H:%M:%S%Z
+date -u +%H:%M:%S
+date -u + %H:%M:%S
+date -u +%Y%m%d %H:%M:%S
+date -u +%Y%m%d/%H:%M:%S
+date -u +%Y-%m-%d/%H:%M:%S
+date -u +%Y-%m-%dT/%H:%M:%S
+date -u +%Y-%m-%dT%H:%M:%S
+date -u +%Y-%m-%d\t%H:%M:%S
+date -u +%Y-%m-%d%H:%M:%S
+date -u +"%Y-%m-%d %H:%M:%S"
+echo date: date -u +"%Y-%m-%d %H:%M:%S"
+echo date: ;date -u +"%Y-%m-%d %H:%M:%S"
+echo -e date: ;date -u +"%Y-%m-%d %H:%M:%S"
+echo -i date: ;date -u +"%Y-%m-%d %H:%M:%S"
+echo -a date: ;date -u +"%Y-%m-%d %H:%M:%S"
+echo -e date: ;date -u +"%Y-%m-%d %H:%M:%S"
+echo -l date: ;date -u +"%Y-%m-%d %H:%M:%S"
+echo -c date: ;date -u +"%Y-%m-%d %H:%M:%S"
+echo -0 date: ;date -u +"%Y-%m-%d %H:%M:%S"
+date -u +"%Y-%m-%d %H:%M:%S" 
+{1..10}
+for i in {1..10}; echo hello
+for i in {1..10}; echo hello; end
+for i in {1..10}; echo hello
+for i in {1..10}; sleep 1; date %M:%S
+for i in {1..10}; date +%M:%S
+for i in {1..10}; date +%H:%M:%S
+date +%H:%M:%S..log >> 
+date +%H:%M:%S..log 
+echo hello..date +%H:%M:%S 
+date +%H:%M:%S .. jfdlks
+date +%H:%M:%S ..jfdlks
+date +%H:%M:%S..jfdlks
+date +%H:%M:%S..jf dlks
+date +%H:%M:%S.."lksjfak"
+date +%H:%M:%S"lksjfak"
+date +%H:%M:%S" ERROR"
+nmcli
+nmcli c d
+nmcli c d HUJI-guest
+nmcli c u HUJI-guest
+systemctl stop NetworkManager && systemctl start iwd
+systemctl status NetworkManager iwd
+builtin cd -- /home/nadav/python_files
+ls
+ls small_projects
+cd small_projects/mathgames
+ls
+cd chaos
+ls
+cd ..
+v gameoflife.py
+ls
+llc
+tldr llc
+tldr lld
+tldr lldb
+tldr lli
+tldr llm
+ls
+builtin cd -- /home/nadav/python_files/small_projects/mathgames/chaos
+ls
+cd ..
+ls
+ll
+man gh
+tldr p
+tldr cp
+cd Music
+ls
+cd
+cd Downloads/
+ls
+cp -i --help
+find -mtime 30
+find -mtime 365
+find -mtime 3
+find -mtime -3
+find -mtime -30
+find -mtime -35
+find -name "×ª×©×¤×ƒµ(*"
+find --name "×ª×©×¤×ƒµ(*"
+find -name "*×ª×©×¤×ƒµ(*"
+find -name "*×ª×©×¤×ƒµ(*" | rm
+find -name "*×ª×©×¤×ƒµ(*" | rm 
+rm "*×ª×©×¤×ƒµ(*"
+find -name "*×ª×©×¤×ƒµ(*" -exec rm
+find -name "*×ª×©×¤×ƒµ(*" -exec rm {} 
+find -name "*×ª×©×¤×ƒµ(*" -exec rm {} ;
+man find
+gh auth status
+gh auth login -h github.com
+gh auth status
+gh auth login -h github.com
+gh auth login -h github.com
+gh auth login -h github.com
+man gh
+builtin cd -- /home/nadav/python_files/cognition/y2
+ls
+v tmp.py
+ls
+cd
+ls
+ls |grep Dow
+builtin cd -- /home/nadav/python_files/cognition/y2
+v tmp.py
+tldr uniq
+top
+ls
+kill 6347 
+kill 6347 
+sudo kill 6347 
+ls Downloads
+ls Downloads |grep py
+systemctl status NetworkManager
+nmcli c u eduroam
+nmcli c u eduroam --ask
+nmcli c u eduroam --ask
+cat /etc/wpa_supplicant/wpa_supplimcant.conf
+sudo cat /etc/wpa_supplicant/wpa_supplimcant.conf
+sudo ls /etc/wpa_supplicant/
+sudo cat /etc/wpa_supplicant/eduroam.conf
+sudo cat /etc/wpa_supplicant/eduroam.conf > /etc/wpa_supplicant/wpa_supplicant.conf
+sudo mv /etc/wpa_supplicant/eduroam.conf  /etc/wpa_supplicant/wpa_supplicant.conf
+locate *.pem|grep -i USERTrust
+locate *.pem
+locate *.perm|grep -i USERTrust
+ls
+ls /etc/ssl/cert
+ls /etc/ssl/certs
+ls /etc/ssl/certs | grep HARI
+sudo echo /etc/ssl/certs/HARICA_TLS_RSA_Root_CA_2021.pem >> /etc/wpa_supplicant/wpa_supplicant.conf
+su
+ls
+su 
+su 
+curl ifconfig.me
+curl ifconfig.me
+curl -q ifconfig.me
+tldr curl
+curl google.com
+curl ifconfig.me
+man nmcli
+wikiman nmcli
+wikiman nmcli
+sudo kill 9295 
+_iwconfig
+ip w
+ip help
+su 
+reboot
+sudo kill 2177 
+sudo kill 2387 
+systemctl stop NetworkManager
+su 
+systemctl sta NetworkManager
+systemctl start NetworkManager
+su 
+sudo cat /etc/wpa_supplicant/wpa_supplicant.conf
+NetworkManager
+NetworkManager&
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+su
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+su
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+p iwconfig
+p -S iwconfig
+sudo kill 5506 
+cat /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant2.conf
+sudo cp /etc/wpa_supplicant/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant2.conf
+sudo nvim /etc/wpa_supplicant/wpa_supplicant2.conf
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+su
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nvim /etc/wpa_supplicant/wpa_supplicant.conf
+su
+su
+curl ifconfig.me
+curl wtfismyip.com
+curl wtfismyip.com
+curl ifconfig.me
+curl cnn.com
+curl google.com
+curl http://www.google.com/
+curl http://www.google.com
+curl www.google.com
+curl google.com
+ping http://google.com
+ping cnn.com
+ping 1.1.1.1
+ping 8.8.8.8
+tldr ping
+ping host
+ip
+ip a
+ping 127.0.0.1
+curl ipinfo.ip
+curl ipinfo.io
+curl ifconfig.io
+systemctl stop NetworkManager; systemctl start iwd
+systemctl status
+systemctl status iwd NetworkManager
+ls Downloads/wines.csv
+mv Downloads/wines.csv python_files/cognition/y2/
+builtin cd -- /home/nadav/python_files/cognition/y2
+ls
+ls |grep 4
+v ex4.py
+v ex4.py
+ls
+systemctl disable NetworkManager
+sudo systemctl disable NetworkManager
+sudo systemctl enable iwd
+./edu.sh
+builtin cd -- /home/nadav/python_files/cognition/y2
+v
+v
+iwctl stop
+iwctl
+ls
+nvim try2.typ
+builtin cd -- /home/nadav/.cache/nvim
+cd
+builtin cd -- /home/nadav/.config/nvim/lua
+ls
+cd plugins
+ls
+nvim typst.lua
+cd
+nvim try2.typ
+builtin cd -- /home/nadav/.config
+builtin cd -- /home/nadav/.config/calibre/plugins
+cd
+builtin cd -- /home/nadav/.config/nvim/lua/plugins
+nvim
+cd
+nvim try2.typ
+tldr chromium 
+chromium  --app='https://cdn.brandfetch.io/idECK3sDuz/w/820/h/315/theme/dark/logo.png?c=1dxbfHSJFAPEGdCLU4o5B'
+builtin cd -- /home/nadav/.config/nvim/lua/plugins
+nvim
+p -Syu
+chromium --app=http://127.0.0.1:39927/
+chromium --app/http://127.0.0.1:39927/
+chromium --app=http://127.0.0.1:39927/
+nvim try2.typ
+nvim try2.typ
+nvim try.typ
+nvim try.typ
+nvim try.typ
+nvim try2.typ
+nvim try2.typ
+nvim try2.typ
+nvim try2.typ
+nvim .config/nvim/ ls
+nvim .config/nvim/
+nvim .config/nvim/
+nvim .config/nvim/
+nvim .config/nvim/
+nvim try2.typ
+nvim try2.typ
+builtin cd -- /home/nadav/python_files/rl
+v
+v firstrl
+cd firstrl
+v gamerl.py
+cd
+nvim Downloads/ex5.typ
+nvim Downloads/ex5.typ
+nvim Downloads/ex5.typ
+nvim Downloads/ex5.typ
+nvim Downloads/ex5.typ
+nvim
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/nvim/lua/core/options.lua 
+nvim
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/kitty/kitty.conf 
+nvim .config/kitty/kitty.conf 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim .config/nvim/lua/core/options.lua 
+nvim .config/nvim/lua/core/options.lua 
+nvim Downloads/ex5.typ
+nvim Downloads/ex5.typ
+nvim Downloads/ex5.typ
+nvim Downloads/ex5.typ
+nvim Downloads/ex5.typ
+nvim Documents/typ_files
+pacman -Qe |fzf
+nvim .config/nvim/lua/core/ 
+nvim .config/nvim/lua/core/ 
+nvim .config/nvim/lua/core/ 
+nvim
+builtin cd -- /home/nadav/Documents/typ_files
+ls
+nvim
+cd
+fzf
+mv Downloads/ex5.typ python_files/cognition/y2/
+tldr mv
+cd python_files/cognition/y2
+ls
+mkdir ex5
+mv ex5.typ ex5/
+cd ex5
+ls
+nvim ex5.typ
+cd
+man mv
+nvim Documents/typ_files
+pacman -Qe)|fzf
+pacman -Qe|fzf
+tldr evince
+evince -s -i 1 Documents/typ_files/try.pdf
+evince -s -i 1 Documents/typ_files/try.pdf
+evince -f -i 1 Documents/typ_files/try.pdf
+man evince
+evince -h
+tldr g++
+g++ --version
+ls
+cat ls.txt
+rm ls.txt
+ls
+rm try2.typ try.pdf try.typ
+ls
+ls
+cat octave-workspace
+nvim try.cpp
+g++ try.cpp -o try
+ls
+try
+tldr try
+try --help
+./try
+ls
+rm try.cpp
+try*
+man try
+ls
+./try
+cat try
+ELF>@@`5@8@@@ï¿½ï¿½ï¿½``mm   ï¿½ï¿½ï¿½-ï¿½=ï¿½=xï¿½ï¿½-ï¿½=ï¿½PPP@ï¿½ï¿½ï¿½$$ï¿½ ï¿½ ï¿½   Sï¿½tdPPP@Pï¿½td   $$Qï¿½tdRï¿½tdï¿½-ï¿½=ï¿½=``0GNUï¿½ï¿½ï¿½ï¿½GNUï¿½ï¿½ï¿½ï¿½ï¿½ï¿½DSï¿½ï¿½1ï¿½h*ï¿½Qï¿½ï¿½/lib64/ld-linux-x86-64.soï¿½2\
+      Cï¿½"ï¿½cF  , ï¿½@@__gmon_start___ITM_deregisterTMCloneTable_ITM_registerTMCloneTable_ZSt21ios_base_library_initv_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc_ZSt4cout__libc_start_main__cxa_finalizelibstdc++.so.6libm.so.6libgcc_s.so.1libc.so.6GLIBCXX_3.4.32GLIBCXX_3.4GLIBC_2.34GLIBC_2.2.5ï¿½0Bï¿½ï¿½ï¿½t)ï¿½ï¿½ï¿½ï¿½ui	ï¿½0ï¿½ï¿½@ï¿½?ï¿½?ï¿½?ï¿½?ï¿½?@@ï¿½ï¿½Hï¿½Hï¿½ï¿½/Hï¿½ï¿½tï¿½ï¿½Hï¿½ï¿½ï¿½5ï¿½/ï¿½%ï¿½/@ï¿½%ï¿½/hï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½1ï¿½Iï¿½ï¿½^Hï¿½ï¿½Hï¿½ï¿½ï¿½PTE1ï¿½1ï¿½Hï¿½=ï¿½ï¿½c/ï¿½f.ï¿½Hï¿½=ï¿½/Hï¿½ï¿½/H9Hï¿½=/ï¿½ï¿½.ï¿½cï¿½ï¿½ï¿½ï¿½<0]ï¿½f.ï¿½ï¿½@ff.ï¿½ï¿½ï¿½ï¿½gï¿½ï¿½ï¿½UHï¿½ï¿½Hï¿½ï¿½Hï¿½ï¿½.Hï¿½ï¿½Hï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½]ï¿½ï¿½ï¿½Hï¿½Hï¿½ï¿½hello world;$ï¿½ï¿½ï¿½X0ï¿½ï¿½ï¿½@)ï¿½ï¿½ï¿½ï¿½zRï¿½ï¿½ï¿½ï¿½ï¿½&D$4ï¿½ï¿½ï¿½ï¿½ FJ\
+_                                                                                                             ï¿½?;*3$"\ï¿½ï¿½ï¿½ï¿½$Aï¿½C\
+GNU0ï¿½ï¿½ï¿½ï¿½ï¿½\
+`ï¿½ï¿½ï¿½ï¿½ï¿½oï¿½ï¿½ï¿½\
+)\
+@&ï¿½ï¿½~`ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½oï¿½ï¿½ï¿½oï¿½ï¿½ï¿½oï¿½ï¿½ï¿½ï¿½oï¿½=6@GCC: (GNU) 15.2.1 20251112ï¿½ï¿½ï¿½ï¿½	ï¿½=%ï¿½?;@@B Q"l                                                          @XA@@+W s ï¿½ try.cpp__GNU_EH_FRAME_HDR_DYNAMIC_GLOBAL_OFFSET_TABLE__edata_IO_stdin_used__cxa_finalize@GLIBC_2.2.5main__dso_handle_fini__libc_start_main@GLIBC_2.34_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc@GLIBCXX_3.4_init__TMC_END___ZSt4cout@GLIBCXX_3.4__data_start_end__bss_start_ZSt21ios_base_library_initv@GLIBCXX_3.4.32_ITM_deregisterTMCloneTable__gmon_start___ITM_registerTMCloneTable.symtab.strtab.shstrtab.note.gnu.property.note.gnu.build-id.interp.gnu.hash.dynsym.dynstr.gnu.version.gnu.version_r.rela.dyn.rela.plt.init.text.fini.rodata.eh_frame_hdr.eh_frame.note.ABI-tag.init_array.fini_array.dynamic.got.got.plt.data.bss.commentPP.ï¿½ï¿½$Aï¿½ï¿½Iï¿½ï¿½ï¿½oï¿½ï¿½S\
+                                                                                                                      ï¿½ï¿½[ï¿½ï¿½)cï¿½ï¿½ï¿½oï¿½ï¿½pï¿½ï¿½ï¿½op0080p $ï¿½ï¿½2ï¿½D4
+"ljfdsalk"
+tldr bq
+rm try
+nvim
+ls
+tldr g++
+g++ trythis.cpp -o trythis
+./trythis
+nvim
+ls
+nvim trythis.cpp
+g++ trythis.cpp -o trythis
+./trythis
+nvim trythis.cpp
+g++ trythis.cpp -o trythis
+./trythis
+nvim trythis.cpp
+g++ trythis.cpp -o trythis
+./trythis
+ls
+nvim trythis.cpp
+g++ trythis.cpp -o trythis
+nvim trythis.cpp
+g++ trythis.cpp -o trythis
+./trythis
+./trythis
+nvim trythis.cpp
+g++ trythis.cpp -o trythis
+./trythis
+nvim trythis.cpp
+g++ trythis.cpp -o trythis
+./trythis
+nvim trythis.cpp
+builtin cd -- /home/nadav/.config/nvim/lua
+nvim
+cd
+g++ trythis.cpp
+ls
+mv trythis.cpp trycpp.cpp
+g++ trycpp.cpp
+ls
+rm try
+rm trythis
+ls
+g++ trycpp.cpp
+ls
+g++ trycpp.cpp -o
+g++ trycpp.cpp -o trycpp
+ls
+./trycpp
+nvim trycpp.cpp
+nvim trycpp.cpp
+builtin cd -- /home/nadav/.config/nvim/lua/core
+nvim
+cd
+nvim trycpp.cpp
+builtin cd -- /home/nadav/.config/nvim/lua/core
+nvim
+cd
+nvim trycpp.cpp
+builtin cd -- /home/nadav/.config/nvim/lua/core
+nvim
+cd
+nvim trycpp.cpp
+builtin cd -- /home/nadav/.config/nvim/lua/core
+nvim
+cd
+nvim trycpp.cpp
+builtin cd -- /home/nadav/.config/nvim/lua/core
+nvim
+cd
+nvim trycpp.cpp
+nvim trycpp.cpp
+ls
+nvim trycpp.cpp
+ls Documents
+ls python_files/cognition/y2/ex5
+ls python_files/cognition/y2
+ls python_files/cognition/y2/ex5
+nvim python_files/cognition/y2/ex5
+nvim python_files/cognition/y2/ex5
+nvim trycpp.cpp
+nvim trycpp.cpp
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+nvim
+nvim
+ls
+nvim trycpp.cpp
+nvim trycpp.cpp
+nvim trycpp.cpp
+nvim trycpp.cpp
+nvim trycpp.cpp
+mkdir cpp_files
+ls
+mv trycpp trycpp.cpp cpp_files
+cd cpp_files
+ls
+mv trycpp.cpp binsrc.cpp
+nvim binsrc.cpp
+g++ binsrc.cpp binsrc
+g++ binsrc.cpp -o binsrc
+./trycpp
+nvim trycpp.cpp
+cat trycpp
+ll
+ll -a
+dt
+dt
+ls
+cat a.out
+tldr a.aut
+a.out
+./a.out
+rm a.out
+ls
+builtin cd -- /home/nadav/python_files/cognition/y1/ex5
+nvim
+cd
+cd - 
+cd .. ..
+cd .. 
+cd .. 
+cd y2
+ls
+cd ex5
+ls
+nvim
+typst compile ex5.typ
+ls
+ex5.pdf
+./ex5.pdf
+ll
+ls
+nvim try.typ
+ls Dow
+tldr find
+find Downloads -mtime -help
+find Downloads -mtime --help
+find Downloads  --help
+find Downloads  -daystart -mtime -1 
+find Downloads/  -daystart -mtime -1 
+find Downloads/  -daystart -mtime -1 -type f
+find Downloads/  -daystart -mtime -1 -type f | mv python_files/cognition/y2/ex5/
+mv $(find Downloads/  -daystart -mtime -1 -type f | mv python_files/cognition/y2/ex5/
+mv $(find Downloads/  -daystart -mtime -1 -type f )python_files/cognition/y2/ex5/)
+mv $(find Downloads/  -daystart -mtime -1 -type f )python_files/cognition/y2/ex5/
+mv $(find Downloads/  -daystart -mtime -1 -type f ) python_files/cognition/y2/ex5/
+ls
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+ls
+typst compile ex5.typ
+o ex5.pdf&
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+o ex5.pdf&
+typst compile ex5.typ
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+typst compile ex5.typ
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+cd
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+typst c ex5.typ
+ls
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+typst c ex5.typ
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+typst c ex5.typ
+ls
+builtin cd -- /home/nadav/python_files/cognition/y2
+ls
+tldr mv
+man mv
+mkdir ex3
+ls | grep 3
+mv ex3.py ex3try1.py ex3p2.py ex3
+nvim 
+nvim 
+cd ex5
+v
+v
+v
+v
+ls
+mv $(find Pictures  -daystart -mtime -1 -type f ) python_files/cognition/y2/ex5/
+ls
+builtin cd -- /home/nadav/python_files/cognition/y2/ex5
+ls
+typst c ex5.typ
+nvim
+ls
+cd cpp_files
+ls
+cat trycpp.cpp
+nvim trycpp.cpp
+nvim trycpp.cpp
+cd cpp_files
+nvim trycpp.cpp
+nvim lang2.typ
+ls
+cd cpp_files
+ls
+nvim trycpp.cpp
+nvim trycpp.cpp
+cd
+ip a
+ls
+cd Documents/typ_files
+ls
+ls |grep typ|head
+nvim
+ls
+typst c mass.typ
+ls
+o mass.pdf
+×ƒ²×ƒ°
+dt
+dt
+builtin cd -- /home/nadav/Documents/typ_files
+ls
+nvim mass.typ
+nvim 
+cd Documents/typ_files
+typst c mass.typ
+o mass.pdf
+typst c mass.typ
+o mass.pdf
+typst c mass.typ
+typst c mass.typ
+o mass.pdf
+nvim
+cd Documents/typ_files
+typst c mass.typ
+o mass.pdf
+ls
+nvim lang2.typ
+cd Downloads
+ls
+ls |grep ×ƒ±×¨×§×ƒ¼×ƒ¹
+×ƒ»×ƒ¶×ƒ»
+×ƒ±×ƒ²
+cd
+ls
+builtin cd -- /home/nadav/python_files/cognition/y2
+ls
+cd ex5
+ls
+ls |grep ×ƒ€×¨×§
+ls |grep ×ƒ±×¨×§
+mv $(ls |grep ×ƒ±×¨×§ ) jsdfa
+mkdir ~/Downloads/rotate
+mv $(ls |grep ×ƒ±×¨×§ ) ~/Downloads/rotate
+mv ×ƒ±×¨×§×ƒ¼×ƒ¹\ ×ƒ³×ƒ¹×ƒ°×ƒ¼×ƒµ×ƒ²\ 1.pdf ×ƒ±×¨×§×ƒ¼×ƒ¹\ ×ƒ³×ƒ¹×ƒ°×ƒ¼×ƒµ×ƒ²\ 2.pdf ×ƒ±×¨×§×ƒ¼×ƒ¹\ ×ƒ‚×ƒ¾×ƒµ×ƒ³×ƒ¹×ƒ½\ ×ƒ·×ƒ×¨×ƒ¹×ƒ½\ ×ƒ³×ƒ¹×ƒ°×ƒ¼×ƒµ×ƒ²\ 1.pdf ~/Downloads/rotate
+ls
+cd 
+cd Downloads/rotate
+ffmpeg -i ×ƒ±×¨×§×ƒ¼×ƒ¹\ ×ƒ³×ƒ¹×ƒ°×ƒ¼×ƒµ×ƒ²\ 1.pdf  -vf "transpose=1" berk1.pdf\
+
+mv ×ƒ±×¨×§×ƒ¼×ƒ¹\ ×ƒ³×ƒ¹×ƒ°×ƒ¼×ƒµ×ƒ²\ 1.pdf berk1.pdf
+ffmpeg -i berk1.pdf  -vf "transpose=1" berk1.pdf\
+
+qpdf --rotate=+90:all berk1.pdf berk1_rotated.pdf\
+
+tldr qpdf 
+qpdf --rotate=90 berk1.pdf berk1_rotated.pdf\
+
+ls
+o berk1_rotated.pdf
+qpdf --rotate=180 berk1.pdf berk1_rotated.pdf\
+
+o berk1_rotated.pdf
+rm berk1_rotated.pdf
+o berk1.pdf
+qpdf --rotate=-90 berk1.pdf berk1_rotated.pdf\
+
+o berk1_rotated.pdf
+mv ×ƒ±×¨×§×ƒ¼×ƒ¹\ ×ƒ³×ƒ¹×ƒ°×ƒ¼×ƒµ×ƒ²\ 2.pdf berk2.pdf
+qpdf --rotate=90 berk2.pdf berk2_rotated.pdf\
+
+o berk2_rotated.pdf
+mv ×ƒ±×¨×§×ƒ¼×ƒ¹\ ×ƒ‚×ƒ¾×ƒµ×ƒ³×ƒ¹×ƒ½\ ×ƒ·×ƒ×¨×ƒ¹×ƒ½\ ×ƒ³×ƒ¹×ƒ°×ƒ¼×ƒµ×ƒ²\ 1.pdf berk1other.pdf
+o berk1other.pdf
+qpdf -rotate=-90 berk1other.pdf berk1other.pdf 
+qpdf -rotate=-90 berk1other.pdf berk1other_rotated.pdf 
+ls
+o berk1other_rotated.pdf
+qpdf -rotate=90 berk1other.pdf berk1other_rotated.pdf 
+o berk1other_rotated.pdf
+ls Downloads/rotate
+cd Downloads/rotate
+rm berk2.pdf berk1other.pdf berk1.pdf 
+nvim
+builtin cd -- /home/nadav/cpp_files
+nvim
+cd 
+builtin cd -- /home/nadav/.local/share/Trash/files/nvim/lua/config
+cd
+builtin cd -- /home/nadav/.config/nvim/lua/core
+ls
+nvim
+nvimZ
+cd
+nvim
+builtin cd -- /home/nadav/.config/nvim/lua/core
+nvim
+cd
+nvim
+nvim
+nvim
+nvim
+nvim
+./cpp_files/try
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim Documents/t
+nvim Documents/typ_files
+python 
+bat /usr/lib/python3.13/this.py
+ssh bandit.labs.overthewire.org:2220
+ssh http:/bandit.labs.overthewire.org:2220
+ssh google.com
+ssh bandit.labs.overthewire.org:2220
+cd Documents/typ_files
+ls
+nvim lang2.typ
+nvim
+cd 
+cd Documents/typ_files
+nvim
+cd
+cd .local/state/nvim/swap/%home%nadav%Documents%typ_files%lang2.typ.swp
+nvim
+nvim .local/state/nvim/swap/%home%nadav%Documents%typ_files%lang2.typ.swp
+nvim
+nvim
+nvim
+nvim
+typst c Documents/typ_files/lang2.typ
+nvim .config/hypr/looknfeel.conf
+nvim .local/share/omarchy/default/hypr/windows.conf
+cd .config/hypr
+grep -rc windowrule
+nvim
+nvim
+sudo ls
+tldr mktemp
+mktemp -u
+mktemp -ud
+mktemp -u -d
+mktemp -u --suffix=.py
+ssh bandit0@bandit.labs.overthewire.org -p 2220\
+
+ssh bandit1@bandit.labs.overthewire.org -p 2220\
+
+ls
+la
+ls -a
+cat .bashrc
+ssh bandit1@bandit.labs.overthewire.org -p 2220\
+
+ssh bandit2@bandit.labs.overthewire.org -p 2220\
+
+ssh bandit2@bandit.labs.overthewire.org -p 2220\
+
+ssh bandit3@bandit.labs.overthewire.org -p 2220\
+
+ssh bandit3@bandit.labs.overthewire.org -p 2220\
+
+ssh bandit4@bandit.labs.overthewire.org -p 2220\
+
+ls 
+nvim Documents/md_files
+ls Documents/md_files
+ll Documents/md_files
+cd Documents/md_files
+mv bandit bandit.md
+ls
+ls
+ll
+./todo_summer.md
+glow
+man find
+tldr find
+tldr find | grep size
+builtin cd -- /home/nadav/cpp_files
+nvim
+cd 
+builtin cd -- /home/nadav/Documents/md_files
+nvim perc.md
+bat perc.md
+glow 
+p glow
+p -S glow
+p -S glow
+glow perc.md
+glow
+glow
+tldr ssh
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+touch pswrd
+nvim paswrd
+nvim pswrd
+nvim pswrd
+mv pswrd bandit
+ls
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+nvim bandit
+ssh bandit0@bandit.labs.overthewire.org -p 2220
+sudo 
+sudo ls
+sudo ls
+glow 
+ls
+nvim bandit
+ssh bandit5@bandit.labs.overthewire.org -p 2220
+cat > bandit.md
+bat bandit.md
+cat >> bandit.md
+bat bandit.md
+nvim bandit.md
+nvim bandit
+clear
+man find
+ssh bandit6@bandit.labs.overthewire.org -p 2220
+ssh bandit6@bandit.labs.overthewire.org -p 2220
+exit
+nvim Documents/md_files/perc.md
+ls 
+nvim
+tmux
+tmux -l
+tldr tmux
+tmux ls
+tmux a
+tmux ls
+tldr base64
+ls | base64 -d
+ls | base64 
+ls
+ls | base64 | -d
+ls | base64 | base64 -d
+cd
+t
+nvim
+nvim .config/nvim/lua
+t
+echo $TMUX
+nvim .config/nvim/lua
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim mass.typ
+nvim Documents/typ_files/mass.typ 
+typst c Documents/typ_files/mass.typ
+builtin cd -- /home/nadav/Documents/typ_files
+ls
+o mass.pdf
+nvim trymass.typ
+t
+nvim mass.typ
+ls
+nvim Documents/typ_files/mass.typ
+builtin cd -- /home/nadav/Documents/typ_files
+ls
+cd
+typst c Documents/typ_files/mass.typ
+×ƒ°
+t
+ssh bandit12@bandit.labs.overthewire.org -p 2220
+ssh bandit12@bandit.labs.overthewire.org -p 2220
+ping bandit.labs.overthewire.org
+ping bandit.labs.overthewire.org
+ping bandit.labs.overthewire.org
+ping bandit.labs.overthewire.org
+ping bandit.labs.overthewire.org
+ping bandit.labs.overthewire.org
+nvim
+nvim
+builtin cd -- /home/nadav/python_files/cognition/y2/ex6
+v
+cd
+cd cpp_files
+nvim
+python 
+cd
+builtin cd -- /home/nadav/python_files/cognition
+ls
+cat try.py
+ls
+v colint.py
+cd
+t
+nvim 
+pinta
+pinta
+pinta
+pinta
+pinta
+pinta
+p -u dotnet
+p -u dotnet
+pinta
+builtin cd -- /home/nadav/python_files/cognition/y2/ex6
+v
+nvim
+v
+builtin cd -- /home/nadav/python_files/boids
+v
+builtin cd -- /home/nadav/python_files/boids
+ v
+fzf 
+builtin cd -- /home/nadav/Documents/typ_files
+ls
+typst c mass.typ
+builtin cd -- /home/nadav/python_files/cognition/y2/ex6
+cd
+builtin cd -- /home/nadav/python_files/boids
+cd
+builtin cd -- /home/nadav/python_files/cognition/y2/ex6
+v
+typst c ex6.typ
+ls
+v
+v python_files/cognition/colint.py 
+builtin cd -- /home/nadav/python_files/cognition/y2
+v]
+v
+v
+builtin cd -- /home/nadav/cpp_files
+ls
+cat try.cpp
+./try
+v
+cd
+builtin cd -- /home/nadav/.config/nvim/lua
+v
+cd
+cd cpp_files
+nvim
+cd
+nvim
+nvim
+nvim
+builtin cd -- /home/nadav/python_files/cognition/y2/ex6
+v
+typst c ex6.typ
+ls
+uv run ex6.py
+v
+nvim
+nvim try.typ
+ls
+builtin cd -- /home/nadav/.cache/typst
+cd
+builtin cd -- /home/nadav/Documents/typ_files
+nvim
+builtin cd -- /home/nadav/Documents/typ_files
+nvim
+builtin cd -- /home/nadav/Documents/typ_files
+nvim
+nvim
+cd .local/
+ls
+ls
+ls state
+cd state/nvim
+ls
+ls swap
+ls swap
+cd swap
+ls | rm
+rm $(ls)
+ls
+cd
+builtin cd -- /home/nadav/python_files/cognition/y2
+ls
+nvim ex4/wines.csv 
+builtin cd -- /home/nadav/python_files/cognition/y2
+mkdir ex7
+ls
+cd ex7
+touch ex7.py ex7.typ
+ls
+nvim 
+typst c ex7.typ
+ls
+cd
+builtin cd -- /home/nadav/Documents/typ_files
+ls
+nvim mass.typ
+typst c ex7.typ
+typst c mass.typ
+builtin cd -- /home/nadav/Documents/typ_files
+ls
+nvim
+typst c mass.typ
+builtin cd -- /home/nadav/Documents/typ_files
+nvim
+typst c mass.typ
+builtin cd -- /home/nadav/Documents/typ_files
+nvim
+yazi
+yazi
+yazi
+builtin cd -- /home/nadav/python_files/cognition/y2/ex7
+ls
+o ex7.pdf &
+nvim
+builtin cd -- /home/nadav/Documents/typ_files
+nvim
+typst c mass.typ
+ls
+nvim
+typst c mass.typ
+nvim Documents/md_files/new.md 
+glow Documents/md_files/new.md 
+nvim Documents/md_files/new.md 
+nvim Documents/md_files/new.md 
+builtin cd -- /home/nadav/python_files/cognition/y2/ex7
+ls
+v ex7.py
+builtin cd -- /home/nadav/python_files/cognition/y2/ex6
+nvim
+tldr find
+find ~/Downloads -daystart -mtime -1 
+find ~/Downloads -daystart -mtime -2 
+find ~/Pictures -daystart -mtime -1 
+find ~/Pictures -daystart -mtime -1 -type f -exec mv .
+find ~/Pictures -daystart -mtime -1 -type f -exec mv {} .
+find ~/Pictures -daystart -mtime -1 -type f -exec mv {} .;
+find ~/Pictures -daystart -mtime -1 -type f -exec "mv {} .";
+find ~/Pictures -daystart -mtime -1 -type f 
+find ~/Pictures -daystart -mtime -1 -type f | echo
+find ~/Pictures -daystart -mtime -1 -type f | cat
+find ~/Pictures -daystart -mtime -1 -type f | mv .
+find ~/Pictures -daystart -mtime -1 -type f | wl-copy
+find ~/Pictures -daystart -mtime -1 -type f -exec wc;
+find ~/Pictures -daystart -mtime -1 -type f -exec wc {};
+find ~/Pictures -daystart -mtime -1 -type f -exec wc {} \;
+find ~/Pictures -daystart -mtime -1 -type f -exec mv {} . \;
+ls
+nvim
+typst c ex6.typ
+uv run ex6.py
+uv run ex6.pdf
+o ex6.pdf
+cd ..
+ls
+cd ex7
+v
+typst c ex7.typ
+tldr find
+man find
+find Pictures -mmin 3
+find Pictures -mmin -3
+find Pictures -mmin -10
+find Pictures -mmin -10 -type -f
+find Pictures -mmin -10 -type f
+find Pictures -mmin -10 -type f -exec mv {} python_files/cognition/y2/ex7 \;
+builtin cd -- /home/nadav/python_files/cognition/y2/ex6
+ls
+v
+cd ..
+cd ex7
+v
+typst c ex7.typ
+nvim
+typst c ex7.typ
+builtin cd -- /home/nadav/python_files/cognition/y2/ex7
+v
+typst c ex7.typ
+v
+typst c ex7.typ
+v
+typst c ex7.typ
+nvimDocuments/typ_files/mass.typ 
+nvim Documents/typ_files/mass.typ 
+ls
+nvim Documents/typ_files/mass.typ 
+typst c Documents/typ_files/mass.typ 
+ls
+ls Downloads
+ls Downloads | grep ex
+tldr ls
+ls -lts -lt
+ls -lt
+ls Downloads -lt 
+ls Downloads -lt modified
+ls Downloads -ltr modified
+ls Downloads -lrt modified
+ls Downloads -lt modified
+ls
+find Pictures -mmin -10 -type f -exec mv {} python_files/cognition/y2/ex7 \;
+find Pictures -mmin -10 -type f -exec mv {} python_files/cognition/y2/ex7 \;
+find Pictures -mmin -10 -type f -exec mv {} python_files/cognition/y2/ex7 \;
+find Pictures -mmin -10 -type f
+ls Pictures
+yazi Pictures
+find Pictures -mmin -10 -type f
+find Pictures -mmin -10 -type f -exec mv {} python_files/cognition/y2/ex7 \;
+find Pictures -mmin -10 -type f
+ls python_files/cognition/y2/ex7
+find Pictures -mmin -10 -type f -exec mv {} python_files/cognition/y2/ex7 \;
+find Pictures -mmin -10 -type f -exec mv {} python_files/cognition/y2/ex7 \;
+find Pictures -mmin -10 -type f -exec mv {} python_files/cognition/y2/ex7 \;
+builtin cd -- /home/nadav/python_files/cognition/y2/ex7
+ls
+v
+ls
+yazi
+v
+v
+yazi
+v
+yazi
+v
+yazi
+v
+typst c ex7.typ
+yazi
+builtin cd -- /home/nadav/python_files/cognition/y2/ex7
+ls
+v ex7.py
+builtin cd -- /home/nadav/python_files/cognition/y2/ex7
+v ex7.py
+uvx ty check
+uvx ty check ex7.py
+v
+v
+ls
+nvim
+o "×ª×¨×ƒ²×ƒ¹×ƒ¼ 3 - ×ª×ƒ·×ƒ±×ƒ¹×¨ ×§×ƒµ×ƒ²×ƒ€×ƒ¹×ƒ¸×ƒ¹×ƒ±×ƒ¹.docx"
+ls
+ls
+ls
+mount
+lsblk
+nvim .config/hypr
+ls /dev/
+ls /dev| grep sda
+ls /dev| grep nvm
+ls /dev| grep nvm
+ls /dev| grep nvm
+ls /dev| grep nvm
+ls /dev| grep nvm
+lsblk
+lsblk
+lsblk
+ls
+ls /dev| grep nvm
+ls /dev| grep sd
+ls /dev| grep sda
+ls .local/share/omarchy/default/
+ls .local/share/omarchy/default/hypr/looknfeel.conf
+nvim .local/share/omarchy/default/hypr/looknfeel.conf
+ls /dev| grep nvm
+ls /dev| grep sd
+ls /dev >dev1
+ls /dev >dev2
+ls
+diff dev1 dev2
+ls /dev >dev1
+diff dev1 dev2
+ls /dev >dev1
+ls /dev >dev1
+diff dev1 dev2
+ls /dev >dev1
+diff dev1 dev2
+ls /dev >dev1
+diff dev1 dev2
+ls
+ls /dev >dev1
+diff dev1 dev2
+cat dev2
+ls
+rm dev1 dev2
+rm dev1 dev2
+ls
+cat file
+rm file
+ls
+omarchy-snapshot restore
+ls
+mkdir dotfiles 
+cp .zsh .zshrc .config/nvim .config/hypr .config/waybar .config/tealdeer .config/tmux .config/kitty .
+cp -r .zsh .zshrc .config/nvim .config/hypr .config/waybar .config/tealdeer .config/tmux .config/kitty .
+ls
+cp -r .zsh .zshrc nvim hypr waybar tealdeer tmux kitty dotfiles
+rm -rf .zsh .zshrc nvim hypr waybar tealdeer tmux kitty dotfiles
+mkdir dotfiles 
+cp -r .zsh .zshrc .config/nvim .config/hypr .config/waybar .config/tealdeer .config/tmux .config/kitty dotfiles
+mv Downloads/zshrc .zshrc
+unzip Downloads/zsh-20260114T061451Z-3-001.zip
+ls Downloads .z
+ls Downloads .zsh
+ls -a Downloads .zsh
+ls -a |grep zs
+ls .zsh
+ls -a .zsh
